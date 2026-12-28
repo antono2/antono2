@@ -2,7 +2,7 @@
 
 I’m a software engineer and open-source maintainer. I’ve led a team of four developers and helped clients connect their systems. Today I build games, video software and developer tools in [V](https://vlang.io).
 
-**[Explore the projects and how they work](https://oreskin.de/projects_en.php)** · [Experience and CV](https://oreskin.de/index_en.php) · [Deutsch](https://oreskin.de/index.php)
+**[Explore the projects and how they work](https://oreskin.de/projects_en.php)** · [Deutsch](https://oreskin.de/index.php)
 
 ## What I build
 
