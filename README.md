@@ -1,36 +1,24 @@
-# Games, graphics and developer tools in V
+# Anton Oreskin
 
-I'm a software engineer building open-source applications and reusable libraries
-in the [V programming language](https://vlang.io).
+I’m a software engineer and open-source maintainer. I’ve led a team of four developers and helped clients connect their systems. Today I build games, video software and developer tools in [V](https://vlang.io).
 
-## Applications and examples
+**[Explore the projects and how they work](https://oreskin.de/projects_en.php)** · [Experience and CV](https://oreskin.de/index_en.php) · [Deutsch](https://oreskin.de/index.php)
 
-| Project | Explore |
-| --- | --- |
-| [Torus Trooper](https://github.com/antono2/torus_trooper) | A tunnel-racing arcade shooter with replays and customizable controls. |
-| [Vulkan Video player](https://github.com/antono2/v_vulkan_video) | Hardware-accelerated H.264 video playback with Vulkan. |
-| [V development in Kakoune](https://github.com/antono2/vlang.kak) | An editor environment with code navigation, testing and debugging. |
-| [ImGui examples](https://github.com/antono2/v_imgui_examples) | A widget gallery, plotting dashboard, audio playground and mobile demos. |
+## What I build
 
-## Libraries
+- **[Torus Trooper](https://github.com/antono2/torus_trooper)** is an arcade game for Windows and Linux. Players race through tunnels, customize the controls and share replays.
+- **[Vulkan Video player](https://github.com/antono2/v_vulkan_video)** uses the graphics card to play H.264 video. In tests on NVIDIA graphics cards under Linux and Windows, the decoded frames matched FFmpeg’s output exactly.
+- **[V tools for Kakoune](https://github.com/antono2/vlang.kak)** let developers navigate code, run tests and debug programs without leaving the editor.
+- **[ImGui examples](https://github.com/antono2/v_imgui_examples)** show how to build interactive interfaces, from a plotting dashboard to an audio playground.
 
-| Project | Build with it |
-| --- | --- |
-| [Vulkan](https://github.com/antono2/vulkan) | Graphics and video APIs, with helpers for managing Vulkan resources. |
-| [OpenCL](https://github.com/antono2/opencl) | Parallel computing and examples combining OpenCL with Vulkan. |
-| [ImGui](https://github.com/antono2/imgui) | Interactive interfaces and plots with Dear ImGui and ImPlot. |
-| [GLFW](https://github.com/antono2/glfw) | Window creation, input and graphics contexts. |
-| [Audio](https://github.com/antono2/audio) | Sound playback and 3D positioning. |
-| [H.264](https://github.com/antono2/h264) | H.264 bitstream parsing and video metadata. |
-| [MP4](https://github.com/antono2/minimp4) | MP4 container reading and writing. |
-| [Memory](https://github.com/antono2/memory) | Reusable pools and allocators. |
-| [Vulkan memory allocator](https://github.com/antono2/vulkan_memory_allocator) | GPU memory allocation and suballocation, implemented in V. |
+## How the pieces fit together
 
-## Binding generators
+**Video playback.** [minimp4](https://github.com/antono2/minimp4) reads the MP4 file, [h264](https://github.com/antono2/h264) identifies how the frames are encoded, and [Vulkan](https://github.com/antono2/vulkan) gives the player access to the graphics card’s video decoder.
 
-- [Vulkan generator](https://github.com/antono2/v_vulkan_bindings) — generate Vulkan and Vulkan Video bindings from Khronos registries.
-- [OpenCL generator](https://github.com/antono2/v_opencl_bindings) — generate and validate OpenCL bindings from the Khronos registry.
+**Interactive applications.** [GLFW](https://github.com/antono2/glfw) handles windows and input, [ImGui](https://github.com/antono2/imgui) provides controls and charts, and [Audio](https://github.com/antono2/audio) plays and positions sounds in 3D.
 
-Each project README has demos, downloads and setup details where available.
+**Computing and memory.** [OpenCL](https://github.com/antono2/opencl) runs calculations in parallel. [Memory](https://github.com/antono2/memory) helps applications reuse blocks of memory, and the [Vulkan memory allocator](https://github.com/antono2/vulkan_memory_allocator) manages memory on the graphics card.
 
-[More about my work](https://oreskin.de/projects_en.php) · [Support the projects](https://oreskin.de/dono_en.php)
+**Developer tools.** The [Vulkan generator](https://github.com/antono2/v_vulkan_bindings) and [OpenCL generator](https://github.com/antono2/v_opencl_bindings) turn official specifications into code that V developers can use.
+
+[Support the projects](https://oreskin.de/dono_en.php)
